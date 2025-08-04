@@ -35,3 +35,15 @@ body {
     justify-content: center;
     backdrop-filter: blur(22px);
 }
+
+#hour::after {
+    content: 'Hours';
+}
+
+#min::after {
+    content: 'MINS';
+}
+
+#sec::after {
+    content: 'SECONDS';
+}
